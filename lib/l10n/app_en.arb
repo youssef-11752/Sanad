@@ -1,0 +1,968 @@
+{
+  "@@locale": "en",
+  "appName": "Sanad",
+  "splashTagline": "Every craft has its Sanad.",
+  "splashFooter": "Sanad for every home",
+  "phoneNumber": "Phone number",
+  "nationalId": "National ID",
+  "email": "Email",
+  "password": "Password",
+  "fullName": "Full name",
+  "city": "City",
+  "area": "Area",
+  "loginTitle": "Welcome back to Sanad.",
+  "loginSubtitle": "Log in to your account, and leave the rest to us 😏 .",
+  "forgotPasswordLink": "Forgot password?",
+  "loginButton": "Log in",
+  "dataSecurityNote": "Your data is safe. Your number and address are only shown to the professional after the visit is confirmed.",
+  "firstTimeHere": "First time here?",
+  "createNewAccount": "Create a new account",
+  "termsAgreementNote": "By continuing, you agree to the Terms of Service and Privacy Policy.",
+  "registerTitle": "New account",
+  "registerSubtitle": "Welcome to the Sanad circle",
+  "passwordHint": "At least 8 characters, including a letter and a number.",
+  "agreeToPrivacyAndTerms": "I agree to the Privacy Policy and Terms of Service",
+  "createAccountButton": "Create account",
+  "haveAccount": "Already have an account?",
+  "forgotPasswordTitle": "Forgot password",
+  "enterYourEmail": "Enter your Email ",
+  "sendOtpButton": "Send code",
+  "verifyOtpButton": "Verify Your OTP",
+  "otpTitle": "Enter your code",
+  "otpMessage": "We sent a 6-digit verification code to You Make sure you enter the correct code.",
+  "otpResendButton": "Resend code",
+  "newPasswordTitle": "New password",
+  "enterNewPassword": "Please enter a new password",
+  "confirmPassword": "Confirm password",
+  "doneButton": "Done",
+  "passwordResetSuccessPrefix": "Your password has been reset successfully. Please ",
+  "passwordResetSuccessAction": "log in",
+  "goToLoginButton": "Go to login",
+  "hintFullName": "e.g. Mariam Hassan",
+  "hintPhone": "01135045965",
+  "hintNationalId": "14 digits",
+  "hintEmail": "example@gmail.com",
+  "hintCity": "Select your city",
+  "hintArea": "Select your area",
+  "hintPassword": "Enter your password",
+  "hintConfirmPassword": "Re-enter your password",
+  "hintOtp": "Enter the code",
+  "errorFieldRequired": "This field is required",
+  "errorInvalidPhone": "Invalid phone number",
+  "errorInvalidNationalId": "Invalid national ID",
+  "errorInvalidEmail": "Invalid email",
+  "errorPasswordTooShort": "Password must be at least 8 characters",
+  "errorPasswordWeak": "Password must include a letter and a number",
+  "errorPasswordsNotMatch": "Passwords do not match",
+  "errorInvalidOtp": "Invalid code",
+  "errorMustAgreeTerms": "You must agree to the Privacy Policy and Terms of Service",
+  "appTitle": "Sanad",
+  "homeTitle": "Sanad home",
+  "counterMessage": "You have pushed the button this many times:",
+  "increment": "Increment",
+  "changeLanguage": "Change language",
+  "languageArabic": "العربية",
+  "languageEnglish": "English",
+  "requestsTitle": "My requests",
+  "requestsSubtitle": "All your requests and appointments in one place",
+  "noCustomerRequests": "You haven't submitted any requests yet",
+  "noCustomerRequestsDescription": "Your service requests will appear here.",
+  "requestsLoginRequired": "Log in to view your requests.",
+  "requestDetailsTitle": "Request details",
+  "requestIdLabel": "Request ID",
+  "requestServiceTypeLabel": "Service type",
+  "requestStatusLabel": "Status",
+  "requestDateLabel": "Date",
+  "requestAddressLabel": "Detailed address",
+  "requestServiceUnavailable": "Service not specified",
+  "requestDateUnavailable": "Date not set",
+  "requestConfirmedStatus": "Confirmed",
+  "requestInProgressStatus": "In progress",
+  "requestCancelledStatus": "Cancelled",
+  "requestUnknownStatus": "Unknown",
+  "closeButton": "Close",
+  "currentRequestsTab": "Current ({count})",
+  "@currentRequestsTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pastRequestsTab": "Previous ({count})",
+  "@pastRequestsTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noCurrentOrders": "No current orders.",
+  "noPreviousOrders": "No previous orders.",
+  "ordersLoadError": "Couldn't load your orders.",
+  "retryButton": "Retry",
+  "backNavigation": "Back",
+  "deleteRequestTooltip": "Delete request",
+  "deleteRequestTitle": "Delete request",
+  "deleteRequestConfirmation": "Are you sure you want to delete this request? This cannot be undone.",
+  "deleteButton": "Delete",
+  "cancelButton": "Cancel",
+  "requestDeletedMessage": "The request was deleted.",
+  "requestDeleteError": "Couldn't delete the request. It may have been assigned to a provider.",
+  "currentOrdersSection": "Current requests",
+  "pastVisitsSection": "Your previous visits",
+  "pendingStatus": "Pending",
+  "fulfilledStatus": "Fulfilled",
+  "newRequestButton": "Request a new service",
+  "newRequestComingSoon": "New request creation is coming soon",
+  "homeNavigation": "Home",
+  "categoriesNavigation": "Categories",
+  "myRequestsNavigation": "My requests",
+  "accountNavigation": "Account",
+  "categoriesTitle": "All categories",
+  "categoriesSubtitle": "Choose the service you need",
+  "homeServicesLabel": "Home services",
+  "categoriesSearchHint": "Search for a service or issue",
+  "categoriesNoResults": "No categories match your search",
+  "homeSearchNoResults": "No services match your search",
+  "allRequestsLink": "All requests",
+  "homeAddressTitle": "Service address",
+  "homeAddressLocation": "Nasr City, Cairo",
+  "homeSearchHint": "Search for a service",
+  "allServices": "All services",
+  "trackRequest": "Track request",
+  "homeBannerEyebrow": "Skilled help, closer with Sanad",
+  "homeBannerTitle": "A skilled professional for every repair",
+  "homeBannerDescription": "Trusted professionals for all your home services",
+  "homeRequestServiceButton": "Request a service",
+  "homeServicePrompt": "What service do you need today?",
+  "homeRecommendedProviders": "Recommended professionals",
+  "viewAll": "View all",
+  "homeProviderSpecialty": "Home appliance repair specialist",
+  "homeResponseTime": "Available in 30 minutes",
+  "providerRating": "{rating} ({count} reviews)",
+  "@providerRating": {
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "providerExperience": "{years} years of experience",
+  "@providerExperience": {
+    "placeholders": {
+      "years": {
+        "type": "int"
+      }
+    }
+  },
+  "providerAvailableToday": "Available today",
+  "providerAvailableTomorrow": "Available tomorrow",
+  "providerVisitPrice": "EGP {price} per visit",
+  "@providerVisitPrice": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "newRequestTitle": "New service request",
+  "requestCategoryLabel": "Service category",
+  "requestCityLabel": "City",
+  "requestTitleLabel": "Request title",
+  "requestDetailsLabel": "Problem details",
+  "chooseRequestCategory": "Choose a service category",
+  "chooseRequestCity": "Choose a city",
+  "requestSubmitButton": "Submit request",
+  "requestOptionsError": "Couldn't load services and cities.",
+  "requestCreateError": "Couldn't create the request.",
+  "requestCreatedMessage": "Your request was submitted successfully.",
+  "requestNoCategories": "No categories found. Check the data and Supabase read access.",
+  "requestNoCities": "No cities found. Check the data and Supabase read access.",
+  "navigationComingSoon": "This section is coming soon",
+  "profileSettingsTitle": "My account and settings",
+  "accountProvider": "Service provider account",
+  "accountCustomer": "Customer account",
+  "yourAccount": "Your account",
+  "personalProfile": "Personal profile",
+  "personalProfileSubtitle": "Your name, phone number and details",
+  "profileWelcome": "Welcome to Sanad",
+  "fullNameLabel": "Full name",
+  "phoneNumberLabel": "Mobile number",
+  "cityLabel": "City",
+  "districtLabel": "District",
+  "passwordLabel": "Password",
+  "profilePasswordHint": "At least 8 characters, including a letter and a number.",
+  "profileOkay": "Okay, I understand",
+  "editProfile": "Edit profile",
+  "saveProfile": "Save changes",
+  "requiredField": "This field is required",
+  "invalidPhoneNumber": "Enter a valid phone number",
+  "profileSaved": "Profile details updated",
+  "profileSaveError": "Couldn't save profile details.",
+  "profileLoadError": "Couldn't load your profile.",
+  "passwordChangeUnavailable": "Password changes need an account service connection.",
+  "notifications": "Notifications",
+  "notificationsEnabled": "Order updates and notifications are on",
+  "notificationsDisabled": "Notifications are turned off",
+  "appPreferences": "App preferences",
+  "appearance": "Appearance",
+  "language": "Language",
+  "languageSubtitle": "English • Tap to change language",
+  "privacyAndServicePolicy": "Privacy and service policy",
+  "helpAndSupport": "Help and support",
+  "helpAndSupportSubtitle": "Contact the support team",
+  "supportSubtitle": "We are happy to help",
+  "supportMessage": "If you have any issue, don't hesitate to call us at",
+  "callUs": "Call us",
+  "supportCallUnavailable": "The phone app could not be opened on this device.",
+  "backButtonTooltip": "Back",
+  "logout": "Log out",
+  "logoutPrompt": "Are you sure you want to log out?",
+  "cancel": "Cancel",
+  "ok": "OK",
+  "logoutError": "Couldn't sign out.",
+  "appearanceSubtitle": "Choose the look you prefer.",
+  "saveAppearance": "Save appearance",
+  "themeDark": "Dark",
+  "themeLight": "Light",
+  "themeSystem": "Use device settings",
+  "themeSystemDescription": "Automatically follows your device theme.",
+  "selected": "Selected",
+  "notSelected": "Not selected",
+  "appearancePrivacyNote": "Changing the appearance does not affect your account or orders. Your services stay the same.",
+  "languageTitle": "App language",
+  "languageSlogan": "An experience you understand from the first word.",
+  "languageDescription": "Choose the language you prefer. You can change it at any time.",
+  "arabicLanguage": "Arabic",
+  "arabicLanguageDirection": "Right to left",
+  "englishLanguage": "English",
+  "englishLanguageDirection": "Left to right",
+  "textPreview": "Text preview",
+  "sampleGreeting": "Hello! What do you need today?",
+  "sampleGreetingDescription": "Request a service and follow your orders easily.",
+  "languagePrivacyNote": "Changing the language only updates the app interface. Your account details and requests stay the same.",
+  "saveLanguage": "Save language",
+  "languageFooter": "Your language preference is saved for this app session.",
+  "home": "Home",
+  "services": "Services",
+  "categories": "Categories",
+  "orders": "Orders",
+  "myRequests": "My requests",
+  "account": "Account",
+  "providerServicesNavigation": "My services",
+  "providerOrdersNavigation": "Orders",
+  "privacyTitle": "Your privacy and rights",
+  "privacySubtitle": "Privacy and service policy • Updated 7 November 2026",
+  "privacyNotice": "We want your experience to be clear and safe for everyone. This page explains the main points for both sides.",
+  "privacyDataHeading": "Your data and visit address",
+  "privacyDataBody": "We use your name, service details and visit address to coordinate a request. Before a request is accepted, only the information needed to check the service area and appointment is used. Your contact details are shared only as needed to arrange the visit.",
+  "privacyPhotosHeading": "Work photos",
+  "privacyPhotosBody": "Uploading photos is optional. Photos can help explain the issue or show examples of completed work. Share only images relevant to the request, and avoid including private documents or unrelated personal information. Photos are not used for advertising in this sample policy.",
+  "privacyBookingHeading": "Bookings and inspection fees",
+  "privacyBookingBody": "Sending a request does not mean the booking is confirmed. Wait for the service provider to accept it. Any inspection fee should be shown before you submit the request. Repair work or spare parts are not included unless their price is clearly agreed in advance.",
+  "privacyResponsibilitiesHeading": "Customer and service provider responsibilities",
+  "privacyResponsibilitiesBody": "The customer should describe the issue accurately and provide safe access to the place or device. The service provider should confirm the agreed price and appointment before starting work. If a disagreement or service problem occurs, contact support so the team can help.",
+  "privacyCancellationHeading": "Changes and cancellation",
+  "privacyCancellationBody": "You can request a cancellation before the service visit. For a nearby appointment or a provider delay, contact support to arrange an alternative. No additional fee should be charged without being explained and approved in advance.",
+  "privacyRetentionHeading": "Data retention, deletion and support",
+  "privacyRetentionBody": "Some request records may need to be kept to resolve disputes or meet legal requirements. You can contact support to ask what data is held or request deletion where permitted. Open Help and support from your account to ask a question.",
+  "privacyBack": "I understand — back to settings",
+  "categoryComingSoon": "{category} services are coming soon",
+  "@categoryComingSoon": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "applianceCategory": "Home appliance maintenance",
+  "applianceCategoryDescription": "Repair and maintenance for home appliances",
+  "paintingCategory": "Painting",
+  "paintingCategoryDescription": "Painting, decor, and wall renovations",
+  "carpentryCategory": "Carpentry",
+  "carpentryCategoryDescription": "Home furniture repair and carpentry",
+  "electricalCategory": "Electrical",
+  "electricalCategoryDescription": "Home wiring, lighting, switches, and panels",
+  "airConditioningCategory": "Air conditioning",
+  "airConditioningCategoryDescription": "Air conditioner repair and installation",
+  "plumbingCategory": "Plumbing",
+  "plumbingCategoryDescription": "Leak repair and pipe installation",
+  "dbCatPlumbing": "Plumbing",
+  "dbCatAppliances": "Home appliance maintenance",
+  "dbCatPainting": "Painting",
+  "dbCatCarpentry": "Carpentry",
+  "dbCatElectrical": "Electrical",
+  "dbCatAirConditioning": "Air conditioning",
+  "dbDivWaterLeaks": "Water leaks",
+  "dbDivCloggedDrains": "Clogged drains",
+  "dbDivBrokenPipes": "Broken pipes",
+  "dbDivToilets": "Toilets",
+  "dbDivWashingMachines": "Washing machines",
+  "dbDivRefrigerators": "Refrigerators",
+  "dbDivGasStoves": "Gas stoves",
+  "dbDivWaterHeaters": "Water heaters",
+  "dbDivMicrowaves": "Microwaves",
+  "dbDivWallPainting": "Wall painting",
+  "dbDivCeilingPainting": "Ceiling painting",
+  "dbDivExteriorPainting": "Exterior painting",
+  "dbDivWallpaper": "Wallpaper installation",
+  "dbDivFurnitureRepair": "Furniture repair",
+  "dbDivDoorInstallation": "Door installation",
+  "dbDivWindowRepair": "Window repair",
+  "dbDivCabinetMaking": "Cabinet making",
+  "dbDivWiring": "Wiring installation",
+  "dbDivElectricalRepairs": "Electrical repairs",
+  "dbDivLighting": "Lighting installation",
+  "dbDivSocketRepairs": "Socket repairs",
+  "dbDivCircuitBreaker": "Circuit breaker maintenance",
+  "dbDivAcInstallation": "AC installation",
+  "dbDivMaintenance": "Maintenance",
+  "dbDivGasRefilling": "Gas refilling",
+  "dbDivFilterCleaning": "Filter cleaning",
+  "dbCityCairo": "Cairo",
+  "dbCityNewYork": "New York",
+  "dbCountryEgypt": "Egypt",
+  "dbCountryUsa": "United States of America",
+  "dbUserClient": "Client",
+  "dbUserProvider": "Provider",
+  "dbUserAdmin": "Admin",
+  "periodMorning": "AM",
+  "periodNoon": "PM",
+  "periodEvening": "PM",
+  "statusPending": "Awaiting confirmation",
+  "statusAccepted": "Visit scheduled",
+  "statusInProgress": "In progress",
+  "statusCompleted": "Completed",
+  "statusCancelled": "Cancelled",
+  "statusUnknown": "Unknown",
+  "month1": "January",
+  "month2": "February",
+  "month3": "March",
+  "month4": "April",
+  "month5": "May",
+  "month6": "June",
+  "month7": "July",
+  "month8": "August",
+  "month9": "September",
+  "month10": "October",
+  "month11": "November",
+  "month12": "December",
+  "weekday1": "Monday",
+  "weekday2": "Tuesday",
+  "weekday3": "Wednesday",
+  "weekday4": "Thursday",
+  "weekday5": "Friday",
+  "weekday6": "Saturday",
+  "weekday7": "Sunday",
+  "currencyEgp": "EGP",
+  "moneyAmount": "{amount} EGP",
+  "@moneyAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "dialogErrorTitle": "Error",
+  "dialogSuccessTitle": "Success",
+  "dialogWarningTitle": "Warning",
+  "authUnknownUserType": "Unknown user type!",
+  "authInvalidCredentials": "Incorrect email or password.",
+  "authEmailNotConfirmed": "Please confirm your email first. Check your inbox.",
+  "authLoginFailed": "Login failed. Please try again.",
+  "authLoginConnectionFailed": "Login failed. Please check your connection and try again.",
+  "authEmailAlreadyRegistered": "This email is already registered. Try logging in instead.",
+  "authAccountCreated": "Account created. Please check your email to confirm it.",
+  "authSignupConnectionFailed": "Sign up failed. Please check your connection and try again.",
+  "authCodeSent": "We sent a code to your email",
+  "authSendCodeFailed": "Could not send the code. Please check your connection and try again.",
+  "authVerifyCodeFailed": "Could not verify the code. Please check your connection and try again.",
+  "authPasswordUpdated": "Password updated successfully",
+  "authPasswordUpdateFailed": "Could not update your password. Please check your connection and try again.",
+  "authAcceptPrivacy": "Please accept the Privacy Policy",
+  "homeProviderTitle": "Home Provider",
+  "noUser": "No user",
+  "valNameRequired": "Name is required",
+  "valNameShort": "Name must be at least 3 characters",
+  "valNameLong": "Name must not exceed 30 characters",
+  "valEmailRequired": "Email is required",
+  "valEmailLong": "Email is too long",
+  "valEmailInvalid": "Email must be valid and end with .com",
+  "valCityRequired": "City is required",
+  "valCityShort": "City must be at least 3 characters",
+  "valCityLong": "City must not exceed 15 characters",
+  "valAreaRequired": "Area is required",
+  "valAreaShort": "Area must be at least 3 characters",
+  "valAreaLong": "Area must not exceed 15 characters",
+  "valPasswordRequired": "Password is required",
+  "valPasswordSpaces": "Password must not contain spaces",
+  "valPasswordShort": "Password must be at least 8 characters",
+  "valPasswordLong": "Password must not exceed 64 characters",
+  "valPasswordLetter": "Password must include at least one letter",
+  "valPasswordNumber": "Password must include at least one number",
+  "valOtpRequired": "Enter the code",
+  "valOtpSixDigits": "Enter exactly 6 digits",
+  "noMatchingServices": "No services match your search",
+  "couldNotLoadProviders": "Could not load providers.",
+  "noProvidersAvailable": "No providers are available right now.",
+  "noOrdersYet": "You have no orders yet",
+  "serviceRequestDefault": "Service request",
+  "dateNotSet": "Date not set",
+  "timeSlotFromTo": "from {from} to {to} {period}",
+  "@timeSlotFromTo": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      },
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewsCountSuffix": "{count} reviews",
+  "distanceAwayKm": "{km} km away",
+  "@distanceAwayKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "specialistOf": "{category} specialist",
+  "@specialistOf": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "requestUpdatedOk": "Request updated successfully",
+  "requestUpdatedRefreshFailed": "Request updated, but the list could not be refreshed. Pull down to refresh.",
+  "requestUpdateFailed": "Could not update the request: {error}",
+  "@requestUpdateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "cancelRequestQuestion": "Cancel the request?",
+  "cancelRequestBody": "The request will be cancelled and kept in your request history.",
+  "cancelRequestBodyWithCode": "Request {code} will be cancelled and kept in your request history.",
+  "@cancelRequestBodyWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "confirmCancellation": "Confirm cancellation",
+  "requestCancelledOk": "Request cancelled",
+  "requestCancelledRefreshFailed": "Request cancelled, but the list could not be refreshed. Pull down to refresh.",
+  "requestCancelFailed": "Could not cancel the request: {error}",
+  "@requestCancelFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "requestsLoadFailedTitle": "We couldn't load your requests",
+  "checkConnectionTryAgain": "Check your internet connection and try again.",
+  "ongoingRequestsSection": "Ongoing requests",
+  "noOngoingRequests": "No ongoing requests",
+  "noOngoingRequestsHint": "When you request a new service it will appear here so you can follow it.",
+  "noPastVisits": "No previous visits yet",
+  "editRequestTitle": "Edit request",
+  "visitAddressLabel": "Visit address",
+  "enterVisitAddress": "Enter the visit address",
+  "problemDetailsLabel": "Problem details",
+  "enterMoreProblemDetails": "Write more details about the problem",
+  "visitDateLabel": "Visit date",
+  "timeLabel": "Time",
+  "saveEdit": "Save changes",
+  "editButton": "Edit",
+  "cancelRequestButton": "Cancel request",
+  "trackRequestButton": "Track request",
+  "trackRequestCode": "Track {code}",
+  "@trackRequestCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "requestCancelledDot": "Request cancelled.",
+  "viewDetailsAndInvoice": "View details and invoice →",
+  "requestNewServiceButton": "Request a new service",
+  "requestNumberLabel": "Request number",
+  "serviceLabel": "Service",
+  "specialistLabel": "Specialist",
+  "appointmentLabel": "Appointment",
+  "addressLabel": "Address",
+  "problemDescriptionLabel": "Problem description",
+  "visitFeeLabel": "Visit fee",
+  "requestUpdateTryAgain": "Could not update the request. Please try again.",
+  "requestCancelTryAgain": "Could not cancel the request. Please try again.",
+  "trackStepSent": "Request sent",
+  "trackAwaitingReply": "Waiting for {name}'s reply",
+  "@trackAwaitingReply": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "trackAccepted": "Accepted",
+  "trackProviderAccepted": "{name} accepted the request",
+  "@trackProviderAccepted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "trackVisitScheduled": "Visit scheduled",
+  "trackRequestedDate": "Requested time: {date}",
+  "@trackRequestedDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "trackInspectionRepair": "Inspection and repair",
+  "trackVisitUnderwaySub": "The visit is underway",
+  "trackInspectionDone": "Inspection done",
+  "trackAwaitingVisit": "Waiting for the visit time",
+  "trackRequestCompleted": "Request completed",
+  "trackAfterServiceDone": "After the service is confirmed complete",
+  "trackHeroConfirmedTitle": "Your visit is confirmed.",
+  "trackHeroConfirmedMsg": "{name} accepted your request. We'll see you {day}{slot}.",
+  "@trackHeroConfirmedMsg": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "day": {
+        "type": "String"
+      },
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "trackHeroUnderwayTitle": "The visit is underway.",
+  "trackHeroUnderwayMsg": "{name} is working on your request now.",
+  "@trackHeroUnderwayMsg": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "trackHeroCompletedTitle": "Request completed.",
+  "trackHeroCompletedMsg": "Thank you for trusting Sanad.",
+  "trackHeroCancelledTitle": "The request was cancelled.",
+  "trackHeroCancelledMsg": "You can request a new service any time.",
+  "trackHeroSentTitle": "Your request has arrived.",
+  "trackHeroSentMsg": "We sent your request to {name}, who will confirm the final time once they accept.",
+  "@trackHeroSentMsg": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "providerSpecialistLine": "{name} • Specialist",
+  "@providerSpecialistLine": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "trackYourRequest": "Track your request",
+  "trackHowIsItGoing": "How is your request going?",
+  "visitDetailsTitle": "Visit details",
+  "visitFeeWithAmount": "Visit fee {amount} EGP",
+  "@visitFeeWithAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "callButton": "Call",
+  "trackProviderPhoneUnavailable": "The specialist's number isn't available right now. Try contacting support.",
+  "cannotOpenPhoneApp": "We couldn't open the phone app.",
+  "appointmentUpdated": "Appointment updated",
+  "appointmentUpdateFailed": "Could not update the appointment: {error}",
+  "@appointmentUpdateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "trackLoadFailed": "We couldn't load the request. Check your connection and try again.",
+  "trackNotFound": "This request doesn't exist.",
+  "rescheduleTitle": "Change appointment",
+  "trackNeedHelp": "Need help? The Sanad team is available from 9 AM to 9 PM.",
+  "saveButton": "Save",
+  "issuePickTimeTitle": "Choose a suitable time",
+  "camera": "Camera",
+  "gallery": "Gallery",
+  "issueHeaderTitle": "Tell us about the problem",
+  "issueStepsSubtitle": "1 Request details → 2 Specialist → 3 Confirmation",
+  "changeService": "Change service",
+  "serviceTypeLabel": "Service type",
+  "issueDescriptionHint": "Describe the problem in detail (e.g. the washing machine does not drain)",
+  "issuePhotosLabel": "Photos of the problem (optional)",
+  "devicePhoto": "Device photo",
+  "faultCodePhoto": "Fault code",
+  "issuePhotosHint": "Up to {count} photos • avoid showing people or private information.",
+  "@issuePhotosHint": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "addressHint": "Street, area, city",
+  "addressDetailsLabel": "Address details",
+  "addressDetailsHint": "Floor, apartment number, landmark",
+  "visitDayLabel": "Visit date",
+  "chooseDay": "Choose the day",
+  "suitableTimeLabel": "Suitable time",
+  "chooseTime": "Choose the time",
+  "issueWillSendTo": "We will send the request to {name}, who will confirm the final time after accepting.",
+  "@issueWillSendTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewRequestButton": "Review request",
+  "issueNoBookingYet": "Nothing is booked or paid yet. Review the specialist and the cost first.",
+  "issueSubmitFailedTitle": "Couldn't submit the request",
+  "issueGenericProblem": "Something went wrong, please try again.",
+  "okayButton": "Okay",
+  "reviewVisitTitle": "Review your visit request",
+  "reviewStepsSubtitle": "{current} of {total} • before sending to {name}",
+  "@reviewStepsSubtitle": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "draftRequestChip": "Draft request",
+  "visitFeeShort": "Visit · {amount}",
+  "@visitFeeShort": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "verifiedAvailableTomorrow": "Verified • Available tomorrow",
+  "verifiedBadge": "Verified",
+  "clearCostTitle": "A clear cost from the start",
+  "visitAndDiagnosisFee": "Visit and diagnosis fee",
+  "visitFeeNote1": "Paid after the visit. It doesn't include repairs or spare parts, and isn't deducted from them automatically.",
+  "visitFeeNote2": "Any repair starts only after you approve the quote. There is no advance payment now.",
+  "cancellationPolicyNote": "The final time is confirmed once the specialist accepts. You can cancel for free up to 2 hours before the visit; if it is sooner, contact support.",
+  "agreeVisitFeePolicy": "I have read the visit fee and service policy and I agree to them.",
+  "confirmAndSendVisit": "Confirm and send the visit request",
+  "afterAcceptNote": "After acceptance, you will find the confirmation and all updates in “My requests”.",
+  "issuePhotoPickFailed": "Couldn't pick the photo",
+  "issueSessionExpired": "Your session expired. Log in again and try sending the request.",
+  "issueSubmitFailedDetails": "Couldn't submit the request: {details}",
+  "@issueSubmitFailedDetails": {
+    "placeholders": {
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "issueSubmitFailedRetry": "Couldn't submit the request. Please try again.",
+  "issueUploadFailedDetails": "Couldn't upload the photos: {details}",
+  "@issueUploadFailedDetails": {
+    "placeholders": {
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "issueUploadFailedRetry": "Couldn't upload the photos. Please try again.",
+  "issueSubmitFailedConnection": "Couldn't submit the request. Check your connection and try again.",
+  "providerProfileTitle": "Specialist profile",
+  "dataLoadError": "Something went wrong while loading the data",
+  "tryAgainButton": "Try again",
+  "verifiedIdentity": "Verified identity",
+  "yearsOfExperienceShort": "{years} years of experience",
+  "@yearsOfExperienceShort": {
+    "placeholders": {
+      "years": {
+        "type": "String"
+      }
+    }
+  },
+  "completedVisits": "Completed visits",
+  "yearsOfExperienceLabel": "Years of experience",
+  "ratingLabel": "Rating",
+  "aboutName": "About {name}",
+  "@aboutName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "checkedCategory": "✓ {category}",
+  "@checkedCategory": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "coverageAndHours": "Coverage area and hours",
+  "workingHoursLine": "Saturday–Thursday • 10 AM–8 PM",
+  "visitFeeColonAmount": "Visit fee: {amount} EGP",
+  "@visitFeeColonAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "diagnosisOnlyNote": "Diagnosis only. Repairs and spare parts are quoted separately.",
+  "requestVisitFrom": "Request a visit from {name}",
+  "@requestVisitFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "categoriesCountLine": "{count} categories — every craft has its Sanad",
+  "@categoriesCountLine": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "exploreServices": "Explore services",
+  "noResults": "No results",
+  "categoryTagline": "Pick the problem and we will connect you with the right specialist",
+  "categoryBannerTitle": "A premium service you deserve",
+  "categoryBannerSubtitle": "Professional work by experienced hands",
+  "whatNeedsMaintenance": "What needs maintenance?",
+  "noSubcategories": "No subcategories are available",
+  "specialistsInYourArea": "Specialists in your area",
+  "noProvidersForCategory": "There are no providers for this category right now",
+  "tapProviderToView": "Tap a provider to view their profile",
+  "onboardingTitle1": "Every craft has its Sanad",
+  "onboardingDesc1": "From your washing machine to your home wiring, and from carpentry to car maintenance, request the right service from one place",
+  "onboardingBadge": "Sanad · A craft for every home",
+  "onboardingTitle2": "Experienced people, close to you",
+  "onboardingDesc2": "Choose a verified specialist for your problem, and see their experience, ratings and visit fee before you book",
+  "onboardingTitle3": "From the first request until you are at ease",
+  "onboardingDesc3": "Describe the problem, pick the visit, and follow your request step by step. Sanad is with you until the job is done",
+  "onboardingBrand": "Sanad",
+  "skipButton": "Skip",
+  "welcomeShort": "Welcome",
+  "getStartedButton": "Get started",
+  "nextButton": "Next",
+  "onboardingStepOf": "Step {current} of {total}",
+  "@onboardingStepOf": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "homeTab": "Home",
+  "jobsTab": "My work",
+  "accountTab": "Account",
+  "providerAccount": "Service provider account",
+  "goodMorning": "Good morning, {name}",
+  "@goodMorning": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "matchingRequests": "{count, plural, =0{No requests match your specialty} one{# request matches your specialty} other{# requests match your specialty}}",
+  "@matchingRequests": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "refresh": "Refresh",
+  "matchingNotice": "These requests match your specialty, service area, and schedule. Your profile currently lists washers and refrigerators only.",
+  "currentOrders": "Your current orders",
+  "homeTagline": "Quality work is your best recommendation. Sanad is with you.",
+  "rating": "Your rating",
+  "weeklyVisits": "Visits this week",
+  "matchedRequests": "Matched requests",
+  "newPending": "New • Awaiting your reply",
+  "withinYourArea": "Within your area",
+  "viewRequestAndRespond": "View request and respond",
+  "orderDetails": "View details",
+  "availableForRequests": "Available to receive requests",
+  "providerWorkHours": "Saturday–Thursday • 10 AM–8 PM",
+  "jobsTitle": "Manage your work",
+  "jobsSubtitle": "Your accepted visits, from agreement to completion.",
+  "upcomingVisits": "Next visits",
+  "acceptedAwaitingSchedule": "Accepted • Schedule the visit",
+  "latestCompleted": "Latest completed work",
+  "scheduledCount": "Scheduled ({count})",
+  "@scheduledCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "acceptedCount": "Accepted ({count})",
+  "@acceptedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "completedCount": "Completed ({count})",
+  "@completedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "acceptedStatus": "Accepted",
+  "scheduledStatus": "Scheduled",
+  "completionLater": "Complete later",
+  "visitDetailsAndContact": "Visit details and contact",
+  "startInspectionOnArrival": "Start inspection on arrival",
+  "confirmAppointment": "Confirm with {name}",
+  "@confirmAppointment": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "completedAndCollected": "Completed • Payment collected",
+  "totalAmount": "Total {amount} EGP",
+  "@totalAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "matchingRequestTitle": "New matching request",
+  "requestReceivedAt": "{code} • received {receivedAt}",
+  "@requestReceivedAt": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "receivedAt": {
+        "type": "String"
+      }
+    }
+  },
+  "matchedToSpecialty": "✓ Matches your specialty",
+  "waitingForReply": "Awaiting your reply",
+  "requestAcceptedSuccess": "Request accepted and added to your work",
+  "requestRejectedSuccess": "Request rejected",
+  "acceptRequestButton": "Accept request and confirm visit",
+  "rejectRequestButton": "Reject request • Unavailable at this time",
+  "rejectionFooter": "If rejected, the visit is not added to your work and no fee is charged.",
+  "customerContactAfterAcceptance": "The customer's phone number and arrival details are available after acceptance.",
+  "customerFallback": "Customer",
+  "problemDescriptionBy": "{name}'s problem description",
+  "@problemDescriptionBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noImagesAttached": "No photos attached yet • You can request one in messages.",
+  "imageAttached": "A photo is attached to this request.",
+  "visitAndArea": "Visit time and area",
+  "addressAfterAcceptance": "The full address is available after accepting the request.",
+  "visitFee": "Your visit fee: {amount} EGP",
+  "@visitFee": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "inspectionOnly": "Inspection and diagnosis only. Repairs or parts require {name}'s approval of the price first.",
+  "@inspectionOnly": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "acceptanceWarning": "By accepting, you commit to {when}. If it doesn't work for you, reject the request so we can find an alternative.",
+  "@acceptanceWarning": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "aVisit": "the visit",
+  "acceptRequestFailed": "Could not accept the request. Please try again.",
+  "rejectRequestFailed": "Could not reject the request. Please try again.",
+  "visitNotScheduled": "Time not set",
+  "rejectedRequestNote": "Request rejected {code} • {category}, {date}. Reason: unavailable at that time. No visit or fee.",
+  "@rejectedRequestNote": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "loadErrorTitle": "Something went wrong while loading data",
+  "retry": "Try again",
+  "confirmAppointmentFailed": "Could not confirm the appointment. Please try again.",
+  "startInspectionFailed": "Could not start the inspection. Please try again."
+}

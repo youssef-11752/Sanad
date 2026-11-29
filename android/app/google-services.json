@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "301224363818",
+    "project_id": "sanad-8a37b",
+    "storage_bucket": "sanad-8a37b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:301224363818:android:90bbb3b3bbcad0086d8053",
+        "android_client_info": {
+          "package_name": "com.example.sanad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtKSW7m7RirUXs5mTgqrKPf67uCw99f1g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
