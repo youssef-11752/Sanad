@@ -8,10 +8,12 @@ class HomeHeader extends StatelessWidget {
     super.key,
     this.onSearchChanged,
     required this.onNotificationsTap,
+    this.onAssistantTap,
   });
 
   final ValueChanged<String>? onSearchChanged;
   final VoidCallback onNotificationsTap;
+  final VoidCallback? onAssistantTap;
 
   @override
   Widget build(BuildContext context) {
@@ -22,22 +24,47 @@ class HomeHeader extends StatelessWidget {
         Row(
           textDirection: isArabic ? TextDirection.rtl : TextDirection.ltr,
           children: [
-            InkWell(
-              onTap: onNotificationsTap,
-              borderRadius: BorderRadius.circular(8),
-              child: Container(
-                width: 38,
-                height: 38,
-                decoration: BoxDecoration(
-                  color: context.appPalette.rust,
+            Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                InkWell(
+                  onTap: onNotificationsTap,
                   borderRadius: BorderRadius.circular(8),
+                  child: Container(
+                    width: 38,
+                    height: 38,
+                    decoration: BoxDecoration(
+                      color: context.appPalette.rust,
+                      borderRadius: BorderRadius.circular(8),
+                    ),
+                    child: Icon(
+                      Icons.notifications_none_rounded,
+                      color: context.appPalette.seaShell,
+                      size: 20,
+                    ),
+                  ),
                 ),
-                child: Icon(
-                  Icons.notifications_none_rounded,
-                  color: context.appPalette.seaShell,
-                  size: 20,
-                ),
-              ),
+                if (onAssistantTap != null) ...[
+                  const SizedBox(width: 8),
+                  InkWell(
+                    onTap: onAssistantTap,
+                    borderRadius: BorderRadius.circular(8),
+                    child: Container(
+                      width: 38,
+                      height: 38,
+                      decoration: BoxDecoration(
+                        color: context.appPalette.darkTeal,
+                        borderRadius: BorderRadius.circular(8),
+                      ),
+                      child: Icon(
+                        Icons.smart_toy_outlined,
+                        color: context.appPalette.seaShell,
+                        size: 20,
+                      ),
+                    ),
+                  ),
+                ],
+              ],
             ),
 
             Spacer(),

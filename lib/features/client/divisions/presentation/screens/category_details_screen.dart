@@ -282,20 +282,23 @@ class _CategoryDetailsScreenState extends State<CategoryDetailsScreen> {
                   categoryTitle: widget.categoryTitle,
                 ),
 
-              Container(
-                width: 200,
-                height: 70,
-                decoration: BoxDecoration(
-                  color: Colors.red,
-                  borderRadius: BorderRadius.circular(15),
-                ),
-                child: Center(
-                  child: Text(
-                    context.l10n.tapProviderToView,
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontSize: 20,
-                      fontWeight: FontWeight.bold,
+              Center(
+                child: Container(
+                  width: 160,
+                  height: 54,
+                  decoration: BoxDecoration(
+                    color: Colors.red,
+                    borderRadius: BorderRadius.circular(15),
+                  ),
+                  child: Center(
+                    child: Text(
+                      context.l10n.tapProviderToView,
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(
+                        color: Colors.white,
+                        fontSize: 15,
+                        fontWeight: FontWeight.bold,
+                      ),
                     ),
                   ),
                 ),

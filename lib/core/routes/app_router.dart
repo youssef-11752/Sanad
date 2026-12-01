@@ -17,6 +17,8 @@ import 'package:sanad/features/onboarding/presentation/screens/onboarding_screen
 import 'package:sanad/features/session_security/data/session_security_controller.dart';
 import 'package:sanad/features/session_security/presentation/session_approval_screen.dart';
 import 'package:sanad/features/splash/presentation/screens/splash_Screen.dart';
+import 'package:sanad/features/sanad_assistant/presentation/manager/sanad_assistant_provider.dart';
+import 'package:sanad/features/sanad_assistant/presentation/screens/sanad_assistant_screen.dart';
 
 final GoRouter router = GoRouter(
   navigatorKey: rootNavigatorKey,
@@ -30,6 +32,7 @@ final GoRouter router = GoRouter(
       '/clientHome',
       '/notifications',
       '/createIssue',
+      '/sanadAssistant',
     };
 
     if (security.mustBlockCurrentSession) {
@@ -105,6 +108,16 @@ final GoRouter router = GoRouter(
         create: (_) => CreateIssueProvider(state.extra as CreateIssueArgs),
         child: const DescribeIssueScreen(),
       ),
+    ),
+    GoRoute(
+      path: '/sanadAssistant',
+      builder: (context, state) {
+        final roleExtra = state.extra as String?;
+        final role = roleExtra == 'provider'
+            ? AssistantRole.provider
+            : AssistantRole.customer;
+        return SanadAssistantScreen(role: role);
+      },
     ),
   ],
 );

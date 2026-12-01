@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:go_router/go_router.dart';
 import 'package:sanad/features/provider/provider_home/presentation/cubit/home_cubit.dart';
 import 'package:sanad/core/widgets/app_state_views.dart';
 import 'package:sanad/core/constants/colors.dart';
@@ -45,8 +46,29 @@ class ProviderHomePage extends StatelessWidget {
         child: AppBar(
           backgroundColor: context.appPalette.cream,
 
-          leadingWidth: 70,
-          leading: NotificationButton(),
+          leadingWidth: 110,
+          leading: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const NotificationButton(),
+              GestureDetector(
+                onTap: () => context.push(
+                  '/sanadAssistant',
+                  extra: 'provider',
+                ),
+                child: Container(
+                  height: 50,
+                  width: 40,
+                  alignment: Alignment.center,
+                  child: Icon(
+                    Icons.smart_toy_outlined,
+                    color: context.appPalette.darkTeal,
+                    size: 26,
+                  ),
+                ),
+              ),
+            ],
+          ),
 
           actionsPadding: EdgeInsetsDirectional.only(end: 15, top: 3),
           actions: [AppBarActions(name: data.profile.firstName)],

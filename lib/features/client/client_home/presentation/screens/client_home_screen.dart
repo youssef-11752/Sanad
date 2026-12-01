@@ -64,6 +64,10 @@ class _ClientHomeScreenState extends State<ClientHomeScreen> {
               children: [
                 HomeHeader(
                   onNotificationsTap: () => context.push('/notifications'),
+                  onAssistantTap: () => context.push(
+                    '/sanadAssistant',
+                    extra: 'customer',
+                  ),
                   onSearchChanged: (value) {
                     setState(() => _serviceQuery = value);
                   },
